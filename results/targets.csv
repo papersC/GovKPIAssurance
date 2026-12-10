@@ -1,0 +1,89 @@
+agency,complaint_type,target_h
+DEP,*agency default*,48
+DEP,Air Quality,48
+DEP,Asbestos,4
+DEP,Hazardous Materials,4
+DEP,Industrial Waste,8
+DEP,Lead,48
+DEP,Noise,120
+DEP,Sewer,8
+DEP,Water Conservation,24
+DEP,Water Quality,504
+DEP,Water System,24
+DOHMH,*agency default*,72
+DOHMH,Asbestos,168
+DOHMH,Beach/Pool/Sauna Complaint,120
+DOHMH,Day Care,2160
+DOHMH,Drinking Water,168
+DOHMH,Food Establishment,2160
+DOHMH,Food Poisoning,48
+DOHMH,Illegal Animal Kept as Pet,4
+DOHMH,Indoor Air Quality,24
+DOHMH,Indoor Sewage,1080
+DOHMH,Mobile Food Vendor,2160
+DOHMH,Mold,24
+DOHMH,Mosquitoes,4
+DOHMH,Non-Residential Heat,2160
+DOHMH,Pet Shop,4
+DOHMH,Poison Ivy,720
+DOHMH,Rodent,4
+DOHMH,Smoking,2160
+DOHMH,Standing Water,4
+DOHMH,Tattooing,2160
+DOHMH,Unleashed Dog,4
+DOHMH,Unsanitary Animal Pvt Property,4
+DOHMH,Unsanitary Pigeon Condition,4
+DOT,*agency default*,72
+DOT,Bike Rack Condition,336
+DOT,Bridge Condition,48
+DOT,Broken Parking Meter,24
+DOT,Bus Stop Shelter Complaint,240
+DOT,Bus Stop Shelter Placement,24
+DOT,Curb Condition,504
+DOT,E-Scooter,240
+DOT,Highway Condition,120
+DOT,Highway Sign - Damaged,240
+DOT,Outdoor Dining,336
+DOT,Sidewalk Condition,336
+DOT,Street Condition,48
+DOT,Street Light Condition,48
+DOT,Street Sign - Damaged,168
+DOT,Street Sign - Dangling,168
+DOT,Street Sign - Missing,168
+DOT,Traffic Signal Condition,4
+DPR,*agency default*,2160
+DPR,Animal in a Park,4
+DPR,Damaged Tree,1080
+DPR,Dead/Dying Tree,2160
+DPR,Illegal Tree Damage,1080
+DPR,Maintenance or Facility,1440
+DPR,New Tree Request,2160
+DPR,Overgrown Tree/Branches,2160
+DPR,Root/Sewer/Sidewalk Condition,2160
+DPR,Uprooted Stump,2160
+DPR,Violation of Park Rules,4
+DPR,Wood Pile Remaining,2160
+DSNY,*agency default*,72
+DSNY,Abandoned Bike,240
+DSNY,Adopt-A-Basket,2160
+DSNY,Commercial Disposal Complaint,120
+DSNY,Dead Animal,72
+DSNY,Derelict Vehicles,24
+DSNY,Dirty Condition,72
+DSNY,Dumpster Complaint,120
+DSNY,Electronics Waste Appointment,72
+DSNY,Graffiti,2160
+DSNY,Illegal Dumping,120
+DSNY,Illegal Posting,72
+DSNY,Incorrect Data,120
+DSNY,Litter Basket Complaint,168
+DSNY,Litter Basket Request,168
+DSNY,Lot Condition,1080
+DSNY,Missed Collection,120
+DSNY,Obstruction,72
+DSNY,Residential Disposal Complaint,72
+DSNY,Sanitation Worker or Vehicle Complaint,168
+DSNY,Seasonal Collection,120
+DSNY,Snow or Ice,72
+DSNY,Street Sweeping Complaint,168
+DSNY,Vendor Enforcement,4

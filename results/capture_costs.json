@@ -1,0 +1,18 @@
+{
+  "n_records": 876479,
+  "capture_events": 1733737,
+  "hash_us": 22.454997947208756,
+  "capture_batches": 48888,
+  "blocks": 245,
+  "batch_mean": 35.463447062673865,
+  "ledger_capture_bytes": 8619278,
+  "ledger_total_bytes": 8720998,
+  "ledger_mb": 8.619278,
+  "ledger_total_mb": 8.720998,
+  "bytes_per_record": 9.833981190650318,
+  "raw_mb": 125.22165,
+  "onchain_pct": 6.883217079474676,
+  "sum_build_ms_median": 3.4313060004933504,
+  "sum_build_ms_max": 15.593518000059703,
+  "tx_bytes_mean": 176.30661921125838
+}

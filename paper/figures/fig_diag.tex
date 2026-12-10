@@ -1,0 +1,24 @@
+\begin{tikzpicture}
+\foreach \c/\r/\v in {0/2/0.90,1/2/0.03,2/2/0.07,0/1/0.01,1/1/0.99,2/1/0.00,0/0/0.08,1/0/0.02,2/0/0.90}{\pgfmathtruncatemacro\p{100*\v}\pgfmathsetmacro\tc{\v>0.6?"white":"black"}
+\fill[hm!\p!white] (0+\c*1.6,\r*0.8) rectangle +(1.6,0.8); \node[font=\footnotesize,text=\tc] at (0+\c*1.6+0.8,\r*0.8+0.4) {\v};}
+\node[font=\scriptsize,align=center,anchor=north] at (0.8,-0.05) {Threshold};
+\node[font=\scriptsize,align=center,anchor=north] at (2.4,-0.05) {Denominator};
+\node[font=\scriptsize,align=center,anchor=north] at (4.0,-0.05) {Double};
+\node[font=\scriptsize,align=right,anchor=east] at (-0.05,2.0) {Threshold\\shifting};
+\node[font=\scriptsize,align=right,anchor=east] at (-0.05,1.2) {Denominator\\adjustment};
+\node[font=\scriptsize,align=right,anchor=east] at (-0.05,0.4) {Double\\counting};
+\node[font=\footnotesize,anchor=base] at (2.4,2.52) {Rule-based (argmax $z$)};
+\foreach \c/\r/\v in {0/2/0.89,1/2/0.03,2/2/0.09,0/1/0.01,1/1/0.99,2/1/0.00,0/0/0.09,1/0/0.04,2/0/0.88}{\pgfmathtruncatemacro\p{100*\v}\pgfmathsetmacro\tc{\v>0.6?"white":"black"}
+\fill[hm!\p!white] (5.3+\c*1.6,\r*0.8) rectangle +(1.6,0.8); \node[font=\footnotesize,text=\tc] at (5.3+\c*1.6+0.8,\r*0.8+0.4) {\v};}
+\node[font=\scriptsize,align=center,anchor=north] at (6.1,-0.05) {Threshold};
+\node[font=\scriptsize,align=center,anchor=north] at (7.7,-0.05) {Denominator};
+\node[font=\scriptsize,align=center,anchor=north] at (9.3,-0.05) {Double};
+\node[font=\footnotesize,anchor=base] at (7.7,2.52) {Random forest};
+\node[font=\footnotesize,rotate=90,anchor=south] at (-1.95,1.2) {True type};
+\node[font=\footnotesize] at (2.4,-0.62) {Predicted type};
+\node[font=\footnotesize] at (7.7,-0.62) {Predicted type};
+\shade[bottom color=white,top color=hm] (10.3,0) rectangle (10.48,2.4);
+\node[font=\scriptsize,anchor=west] at (10.5,0.0) {0};
+\node[font=\scriptsize,anchor=west] at (10.5,1.2) {0.5};
+\node[font=\scriptsize,anchor=west] at (10.5,2.4) {1};
+\end{tikzpicture}

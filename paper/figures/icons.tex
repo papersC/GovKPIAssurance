@@ -1,0 +1,99 @@
+% Vector icons drawn in TikZ for the GovAudit figures (all original drawings).
+% Each icon is centred on the origin and spans about 0.8 x 0.8 units before scaling.
+\tikzset{
+  icon/.style={line width=0.55pt, line join=round, line cap=round},
+  % government building: pediment, columns and base
+  pics/govicon/.style={code={
+    \fill[#1!18] (-0.42,0.18) -- (0,0.42) -- (0.42,0.18) -- cycle;
+    \draw[icon,#1] (-0.42,0.18) -- (0,0.42) -- (0.42,0.18) -- cycle;
+    \foreach \x in {-0.3,-0.1,0.1,0.3}{\draw[icon,#1,line width=1.1pt] (\x,-0.24) -- (\x,0.12);}
+    \draw[icon,#1] (-0.44,0.15) -- (0.44,0.15);
+    \fill[#1] (-0.46,-0.36) rectangle (0.46,-0.27);
+  }},
+  % database cylinder
+  pics/dbicon/.style={code={
+    \fill[#1!15] (-0.3,0.28) -- (-0.3,-0.28) arc[start angle=180,end angle=360,x radius=0.3,y radius=0.1] -- (0.3,0.28) arc[start angle=0,end angle=180,x radius=0.3,y radius=0.1] -- cycle;
+    \draw[icon,#1] (-0.3,0.28) -- (-0.3,-0.28) arc[start angle=180,end angle=360,x radius=0.3,y radius=0.1] -- (0.3,0.28);
+    \draw[icon,#1] (0,0.28) ellipse[x radius=0.3,y radius=0.1];
+    \draw[icon,#1] (-0.3,0.09) arc[start angle=180,end angle=360,x radius=0.3,y radius=0.1];
+    \draw[icon,#1] (-0.3,-0.1) arc[start angle=180,end angle=360,x radius=0.3,y radius=0.1];
+  }},
+  % software agent: robot head with antenna
+  pics/agenticon/.style={code={
+    \fill[#1!15] (-0.32,-0.3) rectangle (0.32,0.2);
+    \draw[icon,#1,rounded corners=2pt] (-0.32,-0.3) rectangle (0.32,0.2);
+    \draw[icon,#1] (0,0.2) -- (0,0.34); \fill[#1] (0,0.38) circle (0.05);
+    \fill[#1] (-0.13,0) circle (0.055); \fill[#1] (0.13,0) circle (0.055);
+    \draw[icon,#1] (-0.12,-0.16) -- (0.12,-0.16);
+    \draw[icon,#1] (-0.32,-0.05) -- (-0.4,-0.05); \draw[icon,#1] (0.32,-0.05) -- (0.4,-0.05);
+  }},
+  % ledger: three chained blocks
+  pics/ledgericon/.style={code={
+    \foreach \x/\y in {-0.27/-0.17,0/0.17,0.27/-0.17}{
+      \fill[#1!18,rounded corners=1pt] (\x-0.13,\y-0.13) rectangle (\x+0.13,\y+0.13);
+      \draw[icon,#1,rounded corners=1pt] (\x-0.13,\y-0.13) rectangle (\x+0.13,\y+0.13);
+      \draw[icon,#1] (\x-0.07,\y+0.04) -- (\x+0.07,\y+0.04); \draw[icon,#1] (\x-0.07,\y-0.04) -- (\x+0.07,\y-0.04);}
+    \draw[icon,#1,line width=0.9pt] (-0.17,-0.04) -- (-0.1,0.04);
+    \draw[icon,#1,line width=0.9pt] (0.1,0.04) -- (0.17,-0.04);
+  }},
+  % KPI report: page with folded corner and bars
+  pics/reporticon/.style={code={
+    \fill[white] (-0.26,-0.36) -- (-0.26,0.36) -- (0.14,0.36) -- (0.26,0.24) -- (0.26,-0.36) -- cycle;
+    \draw[icon,#1] (-0.26,-0.36) -- (-0.26,0.36) -- (0.14,0.36) -- (0.26,0.24) -- (0.26,-0.36) -- cycle;
+    \draw[icon,#1] (0.14,0.36) -- (0.14,0.24) -- (0.26,0.24);
+    \fill[#1!70] (-0.16,-0.26) rectangle (-0.08,-0.06);
+    \fill[#1!70] (-0.04,-0.26) rectangle (0.04,0.02);
+    \fill[#1] (0.08,-0.26) rectangle (0.16,0.12);
+    \draw[icon,#1] (-0.18,-0.27) -- (0.18,-0.27);
+  }},
+  % evidence vault: safe with dial
+  pics/vaulticon/.style={code={
+    \fill[#1!15] (-0.32,-0.3) rectangle (0.32,0.3);
+    \draw[icon,#1,rounded corners=1.5pt] (-0.32,-0.3) rectangle (0.32,0.3);
+    \draw[icon,#1] (0.04,0) circle (0.15);
+    \foreach \a in {0,90,180,270}{\draw[icon,#1] (0.04,0) -- ++(\a:0.15);}
+    \draw[icon,#1,line width=1.2pt] (-0.25,0.12) -- (-0.25,-0.12);
+    \fill[#1] (-0.26,-0.38) rectangle (-0.18,-0.3); \fill[#1] (0.18,-0.38) rectangle (0.26,-0.3);
+  }},
+  % auditor or verifier: person with magnifier
+  pics/verifiericon/.style={code={
+    \fill[#1!15] (-0.12,0.18) circle (0.12); \draw[icon,#1] (-0.12,0.18) circle (0.12);
+    \fill[#1!15] (-0.36,-0.36) .. controls (-0.36,0.02) and (0.12,0.02) .. (0.12,-0.36) -- cycle;
+    \draw[icon,#1] (-0.36,-0.36) .. controls (-0.36,0.02) and (0.12,0.02) .. (0.12,-0.36) -- cycle;
+    \fill[white] (0.2,-0.06) circle (0.13); \draw[icon,#1,line width=0.9pt] (0.2,-0.06) circle (0.13);
+    \draw[icon,#1,line width=1.4pt] (0.29,-0.15) -- (0.4,-0.28);
+  }},
+  % statistics: bell curve with threshold
+  pics/staticon/.style={code={
+    \draw[icon,#1] (-0.38,-0.28) -- (0.38,-0.28);
+    \fill[#1!18] (-0.36,-0.28) .. controls (-0.12,-0.28) and (-0.12,0.3) .. (0,0.3) .. controls (0.12,0.3) and (0.12,-0.28) .. (0.36,-0.28) -- cycle;
+    \draw[icon,#1] (-0.36,-0.28) .. controls (-0.12,-0.28) and (-0.12,0.3) .. (0,0.3) .. controls (0.12,0.3) and (0.12,-0.28) .. (0.36,-0.28);
+    \draw[icon,#1,dashed] (0.17,-0.32) -- (0.17,0.22);
+  }},
+  % explanation: pie chart split into contributions
+  pics/pieicon/.style={code={
+    \fill[#1!25] (0,0) -- (90:0.32) arc[start angle=90,end angle=330,radius=0.32] -- cycle;
+    \fill[#1] (0,0) -- (330:0.32) arc[start angle=330,end angle=450,radius=0.32] -- cycle;
+    \draw[icon,#1] (0,0) circle (0.32);
+    \draw[icon,white] (0,0) -- (90:0.32); \draw[icon,white] (0,0) -- (330:0.32);
+  }},
+  % shield with check mark (assurance)
+  pics/shieldicon/.style={code={
+    \fill[#1!15] (0,0.38) -- (0.3,0.27) -- (0.3,0.02) .. controls (0.3,-0.2) and (0.12,-0.32) .. (0,-0.38) .. controls (-0.12,-0.32) and (-0.3,-0.2) .. (-0.3,0.02) -- (-0.3,0.27) -- cycle;
+    \draw[icon,#1] (0,0.38) -- (0.3,0.27) -- (0.3,0.02) .. controls (0.3,-0.2) and (0.12,-0.32) .. (0,-0.38) .. controls (-0.12,-0.32) and (-0.3,-0.2) .. (-0.3,0.02) -- (-0.3,0.27) -- cycle;
+    \draw[icon,#1,line width=1.2pt] (-0.13,0) -- (-0.03,-0.11) -- (0.15,0.12);
+  }},
+  % key (salted commitments)
+  pics/keyicon/.style={code={
+    \draw[icon,#1,line width=1pt] (-0.18,0) circle (0.14);
+    \draw[icon,#1,line width=1pt] (-0.04,0) -- (0.36,0) -- (0.36,-0.12); \draw[icon,#1,line width=1pt] (0.24,0) -- (0.24,-0.1);
+  }},
+}
+% Icon card: \iconcard[text width]{name}{icon centre}{icon}{colour}{text}; font set by /tikz/cardfont
+\tikzset{cardfont/.initial=\footnotesize}
+\newcommand{\iconcard}[6][2.3cm]{%
+  \node[align=left, anchor=west, text width=#1, inner sep=1pt, font=\pgfkeysvalueof{/tikz/cardfont}, execute at begin node={\hyphenpenalty=10000}] (#2-t) at ($(#3)+(0.48,0)$) {#6};
+  \pic[scale=0.82] at (#3) {#4=#5};
+  \begin{scope}[on background layer]
+    \node[draw=#5, fill=#5!5, rounded corners=3pt, line width=0.6pt, inner sep=3pt, fit={($(#3)+(-0.42,-0.42)$)($(#3)+(-0.42,0.42)$)(#2-t)}] (#2) {};
+  \end{scope}}

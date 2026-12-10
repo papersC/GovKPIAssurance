@@ -1,0 +1,42 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the article below."
+title: "GovKPIAssurance: tamper-evident audit trails for government KPI reporting"
+version: 1.0.0
+license: MIT
+repository-code: "https://github.com/papersC/GovKPIAssurance"
+authors:
+  - family-names: Al Suwaidi
+    given-names: Mariam
+    affiliation: Mohammed Bin Rashid Housing Establishment
+  - family-names: Almutawa
+    given-names: Noura
+    affiliation: Mohammed Bin Rashid Housing Establishment
+  - family-names: Almehrizi
+    given-names: Mohammed
+    affiliation: Mohammed Bin Rashid Housing Establishment
+  - family-names: Alqaryouti
+    given-names: Omar
+    affiliation: Mohammed Bin Rashid Housing Establishment
+  - family-names: "Almi'ani"
+    given-names: Khaled
+    affiliation: Higher Colleges of Technology
+    orcid: "https://orcid.org/0000-0002-8869-2157"
+preferred-citation:
+  type: article
+  title: "Tamper-Evident Audit Trails for Government Performance Reporting: Software Agents and Blockchain for Performance Indicator Assurance"
+  journal: "Information"
+  publisher:
+    name: MDPI
+  year: 2026
+  notes: "Submitted manuscript; volume, article number and DOI to be added on publication."
+  authors:
+    - family-names: Al Suwaidi
+      given-names: Mariam
+    - family-names: Almutawa
+      given-names: Noura
+    - family-names: Almehrizi
+      given-names: Mohammed
+    - family-names: Alqaryouti
+      given-names: Omar
+    - family-names: "Almi'ani"
+      given-names: Khaled

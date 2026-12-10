@@ -1,0 +1,30 @@
+{
+  "n_downloaded": 879233,
+  "n_records": 876479,
+  "n_units": 299,
+  "n_units_h2": 149,
+  "unit_median_n": 2447.0,
+  "unit_min_n": 159,
+  "unit_max_n": 10883,
+  "n_targets_type": 83,
+  "sla_mean": 0.6063872996431642,
+  "late_records_h2": 166214,
+  "retrieval": {
+    "rows": 879233,
+    "retrieved_utc": "2026-12-10T06:30:09Z",
+    "where": "created_date >= '2023-01-01T00:00:00' AND created_date < '2024-01-01T00:00:00' AND agency in ('DSNY','DOT','DEP','DPR','DOHMH')",
+    "fields": [
+      "unique_key",
+      "agency",
+      "complaint_type",
+      "descriptor",
+      "incident_zip",
+      "borough",
+      "status",
+      "created_date",
+      "closed_date",
+      "resolution_action_updated_date"
+    ],
+    "source": "https://data.cityofnewyork.us/resource/erm2-nwe9.csv"
+  }
+}

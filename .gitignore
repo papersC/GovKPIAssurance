@@ -1,0 +1,22 @@
+# raw data (download with `make data`)
+data/raw/
+*.part
+# environments / caches
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+# LaTeX build by-products
+paper/**/*.aux
+paper/**/*.log
+paper/**/*.fls
+paper/**/*.fdb_latexmk
+paper/**/*.synctex.gz
+# consensus benchmark working dirs
+consensus/work/
+consensus/bin/
+# misc large / generated
+*.out
+nohup.out
+paper/**/*.bbl
+paper/**/*.blg
